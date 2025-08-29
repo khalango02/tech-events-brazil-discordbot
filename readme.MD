@@ -4,7 +4,7 @@
 ![Docker](https://img.shields.io/badge/Docker-Ready-brightgreen.svg)
 ![Discord](https://img.shields.io/badge/Discord-Bot-blueviolet.svg)
 
-Este bot para Discord envia atualizações sobre eventos do **Agenda Tech Brasil** diretamente em seu servidor. Ele busca os eventos no repositório abaixo:
+Este bot para Discord apenas envia atualizações sobre eventos do **Agenda Tech Brasil** diretamente em seu servidor. Ele busca os eventos no repositório abaixo:
 
 [Eventos JSON](https://raw.githubusercontent.com/agenda-tech-brasil/agenda-tech-brasil/main/src/db/database.json)
 
